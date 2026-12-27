@@ -1,6 +1,6 @@
 package tink.core;
 
-private typedef AnnexableTo<T> = haxe.Constraints.Constructible<T->Void>
+private typedef AnnexableTo<T> = haxe.Constraints.Constructible<T->Void>;
 
 #if (java || cs) @:dce #end // this make sure the generic method is not genrated
 class Annex<Target> {
